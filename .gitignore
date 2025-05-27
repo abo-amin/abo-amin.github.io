@@ -1,0 +1,23 @@
+# Node modules and dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS junk files
+*.log
+
+# Deployment configs (except netlify.toml)
+.env
+*.local
